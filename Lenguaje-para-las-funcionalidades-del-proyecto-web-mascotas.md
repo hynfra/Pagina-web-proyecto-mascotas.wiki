@@ -1,0 +1,1 @@
+Es importante destacar que usaremos el lenguaje PHP orientado a objetos para desarrollar las funcionalidades de la pagina web.
